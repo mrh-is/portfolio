@@ -103,8 +103,8 @@ Concrete approach: use a double ring — a colored outer ring contrasting agains
 ```svelte
 <a href={segment.href} target="_blank" rel="noopener noreferrer">
   {segment.text}<sup aria-hidden="true">↗</sup><span class="visually-hidden">
-    (opens in new tab)</span
-  >
+    (opens in new tab)
+  </span>
 </a>
 ```
 

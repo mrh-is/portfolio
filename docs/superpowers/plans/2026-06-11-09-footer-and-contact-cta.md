@@ -131,8 +131,10 @@ Create `src/lib/components/Footer.svelte`:
       designed &amp; built by me · <a
         href="https://github.com/mrh-is/mrh-is.github.io"
         target="_blank"
-        rel="noopener noreferrer">view source</a
+        rel="noopener noreferrer"
       >
+        view source
+      </a>
     </p>
   </div>
 </footer>
@@ -275,9 +277,9 @@ Create `src/lib/components/ContactCTA.svelte`:
     <p class="lead-in">{leadIn}</p>
   {/if}
   <div class="centerer">
-    <Button href="mailto:me@mrh.is?subject=Let's%20work%20together!"
-      >Let's talk! <EmojiSwitcher lightEmoji="💌" darkEmoji="📬" /></Button
-    >
+    <Button href="mailto:me@mrh.is?subject=Let's%20work%20together!">
+      Let's talk! <EmojiSwitcher lightEmoji="💌" darkEmoji="📬" />
+    </Button>
   </div>
 </Section>
 

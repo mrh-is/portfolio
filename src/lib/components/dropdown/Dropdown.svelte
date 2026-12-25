@@ -22,7 +22,7 @@
 
 <div
   role="none"
-  class:expanded={!!mode}
+  class={{ expanded: !!mode }}
   onmouseleave={() => {
     if (mode !== "hover") {
       return;

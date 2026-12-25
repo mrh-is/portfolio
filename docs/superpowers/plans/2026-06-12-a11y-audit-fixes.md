@@ -490,8 +490,10 @@ Current template:
 ```svelte
 <a {href} target="_blank" rel="noopener noreferrer">
   {@render children()} <span aria-hidden="true">↗</span><span
-    class="visually-hidden">(opens in new tab)</span
+    class="visually-hidden"
   >
+    (opens in new tab)
+  </span>
 </a>
 ```
 
@@ -502,8 +504,8 @@ Change to (superscript `↗`, same visually-hidden text):
   {@render children()}<sup aria-hidden="true">↗</sup><span
     class="visually-hidden"
   >
-    (opens in new tab)</span
-  >
+    (opens in new tab)
+  </span>
 </a>
 ```
 
