@@ -22,9 +22,9 @@
     <p class="lead-in">{leadIn}</p>
   {/if}
   <div class="centerer">
-    <Button href={emailHref}
-      >Let’s talk! <EmojiSwitcher lightEmoji="💌" darkEmoji="📬" /></Button
-    >
+    <Button href={emailHref}>
+      Let’s talk! <EmojiSwitcher lightEmoji="💌" darkEmoji="📬" />
+    </Button>
   </div>
 </Section>
 

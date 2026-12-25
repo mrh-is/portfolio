@@ -81,9 +81,10 @@
       style:height="600px"
     >
       <div
-        class="blob-wrapper"
-        class:entering={phase === "entering"}
-        class:exiting={phase === "exiting"}
+        class={[
+          "blob-wrapper",
+          { entering: phase === "entering", exiting: phase === "exiting" },
+        ]}
         style:left="{config.position.left}%"
         style={blobStyles[index]}
         ontransitionend={(e) => transitionEndHandler(e, index)}
