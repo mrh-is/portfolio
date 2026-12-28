@@ -7,6 +7,7 @@
   "include": [
     "src",
     "vite.config.ts",
+    "cloudflare.config.ts",
     "playwright.config.ts",
     "playwright.live.config.ts",
     "tests",

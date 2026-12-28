@@ -40,3 +40,12 @@ test("every page loads & hydrates without errors", async ({ page }) => {
     page.off("pageerror", onPageError);
   }
 });
+
+// The Worker renders this page on request, unlike the prerendered ones above.
+test("unknown path returns the branded 404 as finished HTML", async ({
+  page,
+}) => {
+  const response = await page.request.get("/not-a-real-page");
+  expect(response.status()).toBe(404);
+  expect(await response.text()).toContain("Page not found");
+});

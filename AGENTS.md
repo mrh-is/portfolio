@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents working with code in this reposi
 
 ## Project Overview
 
-Personal portfolio website for Michael Helmbrecht (mrh.is) — a product designer & developer. Built with SvelteKit 3, Svelte 5 (runes mode), TypeScript, and deployed to Cloudflare Pages.
+Personal portfolio website for Michael Helmbrecht (mrh.is) — a product designer & developer. Built with SvelteKit 3, Svelte 5 (runes mode), TypeScript, and deployed to Cloudflare Workers.
 
 ## Commands
 
@@ -16,7 +16,8 @@ Personal portfolio website for Michael Helmbrecht (mrh.is) — a product designe
 - `pnpm format` — Auto-format with Prettier
 - `pnpm test` — Playwright e2e tests (installs missing browsers, builds, then runs against preview server)
 - `pnpm test:ui` — Playwright tests with interactive UI
-- `pnpm pages:deploy` — Build and deploy to Cloudflare Pages
+- `pnpm workers:deploy` — Build and deploy to Cloudflare Workers (settings in `cloudflare.config.ts`)
+- `pnpm workers:preview` — Build and deploy a preview of the current branch
 
 Pre-commit hook runs `lint-staged` (prettier + eslint --fix on staged .js/.ts/.svelte files).
 

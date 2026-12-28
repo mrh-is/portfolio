@@ -2,7 +2,7 @@ import { defineConfig, devices } from "@playwright/test";
 
 // Smoke tests against the deployed site, to catch problems introduced
 // between our build and the browser (CDN rewrites, headers, caching).
-// This targets the Pages hostname because Bot Fight Mode challenges automated
+// This targets the workers.dev hostname because Bot Fight Mode challenges automated
 // clients on mrh.is, and the free plan can't exempt them.
 export default defineConfig({
   testDir: "./tests-live",
@@ -10,7 +10,8 @@ export default defineConfig({
   workers: 2,
   reporter: [["list"], ["html", { open: "never" }]],
   use: {
-    baseURL: process.env.LIVE_URL ?? "https://mrh-is.pages.dev",
+    baseURL:
+      process.env.LIVE_URL ?? "https://mrh-is.michael-helmbrecht.workers.dev",
     trace: "retain-on-failure",
     screenshot: "only-on-failure",
   },
