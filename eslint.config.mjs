@@ -75,6 +75,7 @@ export default [
     ignores: [
       "build/",
       ".svelte-kit/",
+      ".cloudflare/",
       "dist/",
       "node_modules/",
       "playwright-report/",

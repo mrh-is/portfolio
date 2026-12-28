@@ -2,7 +2,7 @@
 node_modules
 /build
 /.svelte-kit
-/.wrangler
+/.cloudflare
 /package
 *.local
 *.local.*
